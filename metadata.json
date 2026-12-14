@@ -1,0 +1,6 @@
+{
+  "name": "API Control Logístico",
+  "description": "Servicio Backend REST con FastAPI, Pydantic y SQLite para la gestión de viajes y unidades logísticas, con documentación interactiva tipo Swagger (/docs).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
